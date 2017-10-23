@@ -4,7 +4,7 @@ Adding a new show to the viewer only takes a few minutes, so long as the Nelson 
 
 ## How to Prepare the Source Data
 
-**Step 1**: Go to the show's "List of Episodes" entry on wikipedia. For example, here is the [https://en.wikipedia.org/wiki/List_of_Archer_episodes](list of Archer episodes.) Since the tables on the wikipedia page have a "U.S. viewers (millions)" column, this show can easily be added to the viewer.
+**Step 1**: Go to the show's "List of Episodes" entry on wikipedia. For example, here is the [list of Archer episodes.](https://en.wikipedia.org/wiki/List_of_Archer_episodes) Since the tables on the wikipedia page have a "U.S. viewers (millions)" column, this show can easily be added to the viewer.
 
 **Step 2**: Open this Google Docs spreadsheet and make a new sheet for the show.
 
