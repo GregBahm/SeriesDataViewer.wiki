@@ -32,7 +32,7 @@ Delete all other columns, and you're done.
 
 ## How to Export the Source Data in Unity
 
-[https://docs.google.com/spreadsheets/d/1ydmpa7kI5_PLLNnMtNmh5WQJxKXMAHp5-9bH6Pq0D9E/edit?usp=sharing](This spreadsheet) contains the data for all the shows collected so far. Each spreadsheet is exported as a tab-separated values file (.tsv), which is changed to a .txt file and loaded into Unity as a TextAsset.
+[This spreadsheet](https://docs.google.com/spreadsheets/d/1ydmpa7kI5_PLLNnMtNmh5WQJxKXMAHp5-9bH6Pq0D9E/edit?usp=sharing) contains the data for all the shows collected so far. Each spreadsheet is exported as a tab-separated values file (.tsv), which is changed to a .txt file and loaded into Unity as a TextAsset.
 
 To bring a new show from the spreadsheet to Unity, do the following:
 
